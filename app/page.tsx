@@ -33,11 +33,11 @@ import {
   Plus,
 } from "lucide-react";
 import { trackVideoView, trackWhatsAppClick } from "@/lib/analytics";
+import SmartQuoteSection from "@/components/SmartQuote";
 import {
   ComparisonSection,
   ResultsSocialProofSection,
   GuaranteeAndPaymentsBar,
-  CampaignRecommenderSection,
   FaqSection,
 } from "@/components/ConversionSections";
 
@@ -1267,7 +1267,7 @@ export default function WalyMarketingLanding() {
 
             <a
               href={getWhatsAppLink(
-                "¡Hola Waly Marketing! Vi su portafolio web y quiero cotizar videos con IA y embudos de venta."
+                "¡Hola Waly Marketing! Vi su página y quiero anuncios para que más clientes me escriban por WhatsApp."
               )}
               target="_blank"
               rel="noopener noreferrer"
@@ -1963,7 +1963,7 @@ export default function WalyMarketingLanding() {
       </section>
 
       {/* RECOMENDADOR INTERACTIVO DE CAMPAÑA + PREGUNTAS FRECUENTES */}
-      <CampaignRecommenderSection />
+      <SmartQuoteSection />
       <FaqSection />
 
       {/* ========================================================================

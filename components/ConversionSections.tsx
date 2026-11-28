@@ -13,7 +13,6 @@ import {
   ArrowUpRight,
   Star,
   Flame,
-  Sliders,
   TrendingUp,
 } from "lucide-react";
 import { trackWhatsAppClick } from "@/lib/analytics";
@@ -295,210 +294,6 @@ export function GuaranteeAndPaymentsBar() {
 }
 
 /* ============================================================================
-   4. MINI-RECOMENDADOR INTERACTIVO EN 2 CLICS ("ARMA TU CAMPAÑA")
-   ============================================================================ */
-const BUSINESS_NICHES = [
-  {
-    id: "ecommerce",
-    label: "Productos / Regalos / E-Commerce",
-    styleRec: "Storytelling Sensorial + Catálogo a WhatsApp",
-  },
-  {
-    id: "clinica",
-    label: "Clínica / Estética / Salón de Belleza",
-    styleRec: "Autoridad Visual + Transformación & Agenda",
-  },
-  {
-    id: "b2b",
-    label: "Construcción / Inmobiliaria / B2B",
-    styleRec: "Vocero Corporativo + Motion Graphics con Tracking",
-  },
-  {
-    id: "digital",
-    label: "Infoproducto / Software / Marca Personal",
-    styleRec: "Fórmula Viral PAS + Simulación UI en Vivo",
-  },
-];
-
-const GOALS = [
-  {
-    id: "probar",
-    label: "Probar con la promo de esta semana",
-    planName: "Flash",
-    price: "$100.000 COP",
-    valueNum: 100000,
-    reason:
-      "2 videos de 15 s + 3 flyers con textos de venta, listos en 48 horas para que tus clientes te escriban por tu promo de esta semana.",
-  },
-  {
-    id: "mes",
-    label: "Que me escriban todo el mes",
-    planName: "Impulso",
-    price: "$220.000 COP",
-    valueNum: 220000,
-    reason:
-      "4 videos + 6 flyers y 2 ganchos distintos para ver cuál trae más mensajes: material para 2 semanas de anuncios.",
-  },
-  {
-    id: "lanzamiento",
-    label: "Lanzar un producto o abrir mi negocio",
-    planName: "Vende Más",
-    price: "$350.000 COP",
-    valueNum: 350000,
-    reason:
-      "7 videos (uno de 30 s), 9 flyers y 6 textos con 2 enfoques distintos para llenar tu WhatsApp en el lanzamiento.",
-  },
-  {
-    id: "mensual",
-    label: "Tener anuncios activos todos los meses",
-    planName: "Negocio Activo (mensual)",
-    price: "$900.000 COP/mes",
-    valueNum: 900000,
-    reason:
-      "10 videos + 12 flyers cada mes y gestión de Meta Ads hacia tu WhatsApp, con resumen semanal e informe mensual.",
-  },
-];
-
-export function CampaignRecommenderSection() {
-  const [selectedNiche, setSelectedNiche] = useState(BUSINESS_NICHES[0]);
-  const [selectedGoal, setSelectedGoal] = useState(GOALS[1]);
-
-  const customWaMessage = `¡Hola Waly Marketing! Usé el recomendador web:\n• Mi negocio: *${selectedNiche.label}*\n• Mi meta: *${selectedGoal.label}*\n• Paquete recomendado: *${selectedGoal.planName} (${selectedGoal.price})*\n• Estilo sugerido: *${selectedNiche.styleRec}*\nQuiero recibir asesoría para empezar.`;
-
-  return (
-    <section id="cotizador" className="relative z-10 py-20 sm:py-28 px-4 sm:px-8">
-      <div className="max-w-5xl mx-auto">
-        <div className="rounded-[2rem] glass-panel p-6 sm:p-12 border border-cyan-400/30 relative overflow-hidden">
-          <div className="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full bg-cyan-500/15 blur-3xl" />
-
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.22em] text-cyan-300 mb-3 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/25">
-              <Sliders className="w-3.5 h-3.5" />
-              Diagnóstico Interactivo en 10 Segundos
-            </span>
-            <h2
-              style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
-              className="text-2xl sm:text-4xl font-bold text-white mb-2"
-            >
-              Descubre qué plan necesita tu negocio
-            </h2>
-            <p className="text-zinc-400 text-sm">
-              Selecciona tu rubro y tu objetivo para armar tu recomendación a
-              medida.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            {/* Selectores */}
-            <div className="lg:col-span-7 space-y-6">
-              <div>
-                <p className="text-xs font-mono uppercase tracking-wider text-zinc-400 mb-3">
-                  1. ¿Cuál es el giro de tu negocio?
-                </p>
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                  {BUSINESS_NICHES.map((niche) => {
-                    const active = selectedNiche.id === niche.id;
-                    return (
-                      <button
-                        key={niche.id}
-                        type="button"
-                        onClick={() => setSelectedNiche(niche)}
-                        className={`text-left px-4 py-3 rounded-2xl text-xs sm:text-sm font-medium border transition-all ${
-                          active
-                            ? "bg-cyan-400/15 border-cyan-300/60 text-white shadow-[0_0_20px_rgba(0,229,255,0.2)]"
-                            : "bg-white/[0.03] border-white/10 text-zinc-400 hover:text-white hover:border-white/25"
-                        }`}
-                      >
-                        {niche.label}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
-              <div>
-                <p className="text-xs font-mono uppercase tracking-wider text-zinc-400 mb-3">
-                  2. ¿Qué resultado buscas lograr ahora mismo?
-                </p>
-                <div className="space-y-2.5">
-                  {GOALS.map((goal) => {
-                    const active = selectedGoal.id === goal.id;
-                    return (
-                      <button
-                        key={goal.id}
-                        type="button"
-                        onClick={() => setSelectedGoal(goal)}
-                        className={`w-full flex items-center justify-between px-4 py-3.5 rounded-2xl text-xs sm:text-sm font-medium border transition-all ${
-                          active
-                            ? "bg-purple-500/20 border-purple-400/60 text-white shadow-[0_0_20px_rgba(168,85,247,0.22)]"
-                            : "bg-white/[0.03] border-white/10 text-zinc-400 hover:text-white hover:border-white/25"
-                        }`}
-                      >
-                        <span>{goal.label}</span>
-                        <span className="font-mono text-xs text-cyan-300">
-                          {goal.price}
-                        </span>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-            </div>
-
-            {/* Tarjeta de Resultado Recomendado */}
-            <div className="lg:col-span-5 rounded-3xl bg-gradient-to-b from-[#0e1328] to-[#070811] border border-cyan-400/40 p-6 sm:p-7 shadow-[0_20px_60px_-15px_rgba(0,229,255,0.3)]">
-              <span className="inline-block px-3 py-1 rounded-full text-[10px] font-mono uppercase tracking-widest bg-emerald-400/15 border border-emerald-400/35 text-emerald-200 mb-4">
-                ✦ Recomendación Ideal para Ti
-              </span>
-
-              <h3
-                style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
-                className="text-2xl sm:text-3xl font-bold text-white mb-1"
-              >
-                {selectedGoal.planName}
-              </h3>
-              <p className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-purple-300 mb-4">
-                {selectedGoal.price}
-              </p>
-
-              <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed mb-4">
-                {selectedGoal.reason}
-              </p>
-
-              <div className="p-3.5 rounded-2xl bg-white/[0.04] border border-white/10 mb-6">
-                <p className="text-[10px] font-mono uppercase text-zinc-400 mb-1">
-                  Estilo audiovisual sugerido:
-                </p>
-                <p className="text-xs font-semibold text-cyan-200">
-                  {selectedNiche.styleRec}
-                </p>
-              </div>
-
-              <a
-                href={buildWaLink(customWaMessage)}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() =>
-                  trackWhatsAppClick(
-                    `Recomendador: ${selectedGoal.planName}`,
-                    selectedGoal.valueNum
-                  )
-                }
-                className="w-full inline-flex items-center justify-center gap-2 py-4 px-5 rounded-2xl bg-gradient-to-r from-emerald-500 via-teal-400 to-cyan-400 text-[#04110b] font-bold text-sm shadow-[0_10px_30px_rgba(16,185,129,0.45)] hover:brightness-110 transition-all"
-              >
-                <MessageCircle className="w-4 h-4 fill-[#04110b]" />
-                <span>Enviar mi Diagnóstico a WhatsApp</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/* ============================================================================
    5. PREGUNTAS FRECUENTES (ACORDEÓN ANTI-OBJECIONES)
    ============================================================================ */
 const FAQ_ITEMS = [
@@ -521,6 +316,10 @@ const FAQ_ITEMS = [
   {
     q: "¿Trabajan también con negocios fuera de mi ciudad o en otros países?",
     a: "¡Sí! Todo el proceso es 100 % digital y por WhatsApp. Hemos producido piezas para negocios en Bogotá, Medellín, Huila y toda Colombia, así como campañas en español e inglés para clínicas y empresas en Miami y Houston (EE. UU.).",
+  },
+  {
+    q: "¿Puedo pedir un solo video, uno más largo o solo la campaña de Meta Ads?",
+    a: "Sí. En el cotizador inteligente puedes armar tu pedido a la medida: un video de 15 s, uno de 60 s, un video explicativo, la edición de algo que grabaste, un video largo para YouTube o solo la configuración de tus anuncios. Te muestra el precio al instante y te avisa si te sale mejor un plan.",
   },
   {
     q: "¿Cómo es el pago?",
