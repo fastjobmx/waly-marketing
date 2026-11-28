@@ -7,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Waly Marketing — Videos con IA & Embudos",
     short_name: "Waly Marketing",
     description:
-      "Videos comerciales con IA en 48–72h y embudos de alta conversión directo a WhatsApp.",
+      "Anuncios en video y flyers para que tus clientes te escriban por WhatsApp.",
     start_url: "/",
     display: "standalone",
     background_color: "#050505",

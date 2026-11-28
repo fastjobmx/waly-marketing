@@ -861,6 +861,7 @@ interface PricingPlan {
   valueNum: number;
   currency: string;
   summary: string;
+  idealFor: string;
   featured?: boolean;
   features: string[];
   ctaText: string;
@@ -869,87 +870,118 @@ interface PricingPlan {
 
 const PRICING_PLANS: PricingPlan[] = [
   {
-    name: "Impulso Navideño",
-    badge: "ENTRADA RÁPIDA",
+    name: "Flash",
+    badge: "PARA PROBAR",
     price: "$100.000",
     valueNum: 100000,
-    currency: "COP",
-    summary:
-      "Ideal para lanzar una oferta puntual o producto ganador con acabado cinematográfico.",
+    currency: "COP · pago único",
+    summary: "Tu promo de esta semana lista para que los clientes te escriban por WhatsApp.",
+    idealFor: "Restaurantes, tiendas de ropa, salones de belleza y gimnasios.",
     featured: false,
     features: [
-      "1 Video promocional cinematográfico con IA",
-      "Copy persuasivo de alta retención para redes y anuncios",
-      "Formato vertical Full HD (9:16 Reels / TikTok / Stories)",
-      "Diseño sonoro inmersivo + musicalización comercial",
+      "2 videos anuncio de 15 s en vertical 9:16 (Reels, TikTok y Estados)",
+      "3 flyers: 1 cuadrado para Feed y 2 verticales para Historias y Estados",
+      "Voz en off, subtítulos grandes, música y botón para escribirte por WhatsApp",
+      "Textos de venta incluidos, no solo diseño",
+      "Entrega en 48 h · 1 ronda de cambios",
     ],
-    ctaText: "Pedir Impulso Navideño",
+    ctaText: "Quiero el plan Flash",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero adquirir el paquete *Impulso Navideño ($100.000 COP)* (1 Video promocional IA + Copy persuasivo).",
+      "¡Hola Waly Marketing! Quiero el plan *Flash ($100.000 COP)*: 2 videos de 15 s + 3 flyers + textos de venta.",
   },
   {
-    name: "Campaña Waly",
-    badge: "MÁS RENTABLE • TEMPORADA",
-    price: "$450.000",
-    valueNum: 450000,
-    currency: "COP",
-    summary:
-      "El sistema completo de creativos + pauta profesional listo para recibir clientes en tu WhatsApp.",
+    name: "Impulso",
+    badge: "TODO EL MES",
+    price: "$220.000",
+    valueNum: 220000,
+    currency: "COP · pago único",
+    summary: "Para que te sigan escribiendo todo el mes, no solo un día.",
+    idealFor: "Negocios con 2 promos al mes o que necesitan anuncios para 2 semanas.",
+    featured: false,
+    features: [
+      "4 videos de 15 a 20 s",
+      "2 versiones del mismo video con gancho distinto para ver cuál trae más mensajes",
+      "6 flyers: 2 cuadrados y 4 verticales",
+      "4 textos para la publicación y para responder por WhatsApp",
+      "Entrega en 72 h · 1 ronda de cambios",
+    ],
+    ctaText: "Quiero el plan Impulso",
+    whatsappMsg:
+      "¡Hola Waly Marketing! Quiero el plan *Impulso ($220.000 COP)*: 4 videos + 6 flyers + 2 ganchos para probar.",
+  },
+  {
+    name: "Vende Más",
+    badge: "MÁS ELEGIDO",
+    price: "$350.000",
+    valueNum: 350000,
+    currency: "COP · pago único",
+    summary: "Para lanzar un producto, abrir tu negocio o llenar el WhatsApp en una fecha especial.",
+    idealFor: "Lanzamientos, aperturas, Black Friday, Día de la Madre y temporadas.",
     featured: true,
     features: [
-      "3 Videos con IA (diferentes ángulos de venta para escalar)",
-      "Copy persuasivo con psicología de respuesta directa",
-      "Configuración completa y estratégica en Meta Ads",
-      "Segmentación de público con intención real de compra",
-      "Conexión directa de anuncios hacia cierre en tu WhatsApp",
+      "6 videos de 15 s + 1 video principal de 30 s",
+      "Uno de ellos tipo antes / después o testimonio, según tu material",
+      "9 flyers: 3 para Feed y 6 verticales",
+      "6 textos con llamado a escribirte y 2 enfoques distintos para probar",
+      "Voz en off, música y efectos",
+      "Entrega en 5 días hábiles · 2 rondas de cambios",
     ],
-    ctaText: "Activar Campaña Waly",
+    ctaText: "Quiero el plan Vende Más",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero activar el paquete destacado *Campaña Waly ($450.000 COP)* (3 Videos IA + Copy + Configuración Meta Ads).",
+      "¡Hola Waly Marketing! Quiero el plan *Vende Más ($350.000 COP)*: 7 videos + 9 flyers + 6 textos para un lanzamiento.",
   },
   {
-    name: "Ecosistema Digital",
-    badge: "ESCALADO TOTAL",
-    price: "$1.200.000",
-    valueNum: 1200000,
-    currency: "COP",
-    summary:
-      "Infraestructura integral llave en mano para marcas que buscan dominar su mercado.",
+    name: "Negocio Activo",
+    badge: "PLAN MENSUAL",
+    price: "$900.000",
+    valueNum: 900000,
+    currency: "COP / mes",
+    summary: "Nosotros hacemos los anuncios y los ponemos a trabajar; tú respondes los mensajes.",
+    idealFor: "Restaurantes, clínicas estéticas y tiendas con catálogo constante.",
     featured: false,
     features: [
-      "5 Videos cinematográficos con IA de nivel agencia",
-      "Landing Page moderna y veloz enfocada en conversión",
-      "Gestión profesional y optimización continua de Meta Ads",
-      "Estructura completa de embudo de ventas y remarketing",
-      "Integración directa a WhatsApp y acompañamiento estratégico",
+      "10 videos de 15 s y 12 flyers cada mes",
+      "Gestión de Meta Ads: hasta 2 campañas activas hacia tu WhatsApp",
+      "Revisión y optimización 2 veces por semana",
+      "Resumen semanal por WhatsApp e informe mensual de resultados",
+      "1 reunión mensual de 30 min para planear tus promos",
+      "Prioridad de entrega: 24 a 48 h",
     ],
-    ctaText: "Construir Mi Ecosistema",
+    ctaText: "Quiero el plan Negocio Activo",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero cotizar el paquete *Ecosistema Digital ($1.200.000 COP)* (5 Videos + Landing Page + Gestión Meta Ads).",
+      "¡Hola Waly Marketing! Quiero el plan mensual *Negocio Activo ($900.000 COP/mes)*: 10 videos + 12 flyers + gestión de Meta Ads.",
   },
+];
+
+const PLAN_EXTRAS = [
+  { label: "Video extra de 15 s", price: "$39.000" },
+  { label: "Flyer extra", price: "$15.000" },
+  { label: "Guion con voz humana real", price: "desde $49.000" },
+  { label: "Configuración y lanzamiento de campaña Meta Ads", price: "$150.000" },
+  { label: "Optimización y seguimiento por 7 días", price: "$180.000" },
 ];
 
 const METHODOLOGY_STEPS = [
   {
     step: "01",
     icon: Target,
-    title: "Guion & Gancho Psicológico",
+    title: "Un gancho que frena el scroll",
     description:
-      "Estudiamos el dolor exacto de tu comprador y diseñamos los primeros 2 segundos para frenar el scroll en seco.",
+      "Estudiamos qué necesita tu cliente y diseñamos los primeros 2 segundos para que deje de pasar de largo y se quede viendo tu oferta.",
   },
   {
     step: "02",
     icon: Film,
-    title: "Producción Cinematográfica IA",
+    title: "Videos y flyers listos para publicar",
     description:
-      "Creamos escenas hiperrealistas, voceros IA, motion graphics y diseño sonoro sin costos de rodaje tradicional.",
+      "Trabajamos con tus videos de celular o con imágenes de apoyo: voz en off, subtítulos grandes, música y textos de venta, sin costos de rodaje.",
   },
   {
     step: "03",
     icon: Rocket,
-    title: "Embudo Meta Ads → WhatsApp",
+    title: "Anuncios que llevan a tu WhatsApp",
     description:
-      "Conectamos las piezas ganadoras con campañas segmentadas y páginas rápidas que convierten vistas en ventas reales.",
+      "Publicamos y ajustamos tus anuncios en Facebook e Instagram para que la gente no solo mire: te escriba por WhatsApp para comprar.",
   },
 ];
 
@@ -1280,7 +1312,7 @@ export default function WalyMarketingLanding() {
             <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel border-cyan-400/35 mb-8">
               <Sparkles className="w-4 h-4 text-cyan-300" />
               <span className="text-xs sm:text-sm font-medium tracking-wide text-cyan-100/95 uppercase">
-                Agencia de Video Comercial con IA & Embudos de Venta
+                Anuncios en video y flyers para negocios
               </span>
             </div>
           </ZeroGravity>
@@ -1289,15 +1321,16 @@ export default function WalyMarketingLanding() {
             style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
             className="text-4xl sm:text-6xl md:text-7xl xl:text-[4.9rem] font-bold tracking-tight leading-[1.03] text-white mb-7"
           >
-            Hacemos que tu negocio sea{" "}
+            Anuncios que hacen que{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-400 to-purple-500 text-glow">
-              imposible de ignorar.
+              tus clientes te escriban por WhatsApp.
             </span>
           </h1>
 
           <p className="max-w-2xl mx-auto text-base sm:text-xl text-zinc-300 font-normal leading-relaxed mb-10">
-            Producción cinematográfica con Inteligencia Artificial y embudos de
-            alta conversión listos para multiplicar tus clientes en WhatsApp.
+            Videos y flyers listos para Reels, TikTok y Estados, con textos que
+            venden y un botón directo a tu WhatsApp. Desde $100.000 COP, entregados
+            en 48 horas.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
@@ -1310,7 +1343,7 @@ export default function WalyMarketingLanding() {
 
                 <span className="relative inline-flex items-center gap-3 px-8 sm:px-10 py-4 sm:py-5 rounded-full bg-[#090914]/90 backdrop-blur-2xl text-white font-semibold text-base sm:text-lg tracking-wide group-hover:bg-[#0d0d1f]/80 transition-colors">
                   <Sparkles className="w-5 h-5 text-cyan-300 group-hover:rotate-12 transition-transform" />
-                  <span>Ver Paquetes Navideños</span>
+                  <span>Ver planes y precios</span>
                   <ArrowUpRight className="w-5 h-5 text-cyan-300 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </span>
               </a>
@@ -1331,9 +1364,9 @@ export default function WalyMarketingLanding() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl mx-auto">
             {[
               { kpi: `${PORTFOLIO_VIDEOS.length}+`, label: "Videos en Portafolio" },
-              { kpi: "9:16 HD", label: "Reels, TikTok & Ads" },
-              { kpi: "48–72h", label: "Entrega Ágil" },
-              { kpi: "ROAS", label: "Enfoque en Ventas" },
+              { kpi: "9:16 HD", label: "Reels, TikTok y Estados" },
+              { kpi: "48 h", label: "Entrega desde" },
+              { kpi: "WhatsApp", label: "Clientes que te escriben" },
             ].map((stat, idx) => (
               <ZeroGravity
                 key={stat.label}
@@ -1438,9 +1471,9 @@ export default function WalyMarketingLanding() {
                 style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
                 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.06]"
               >
-                Calidad de Hollywood,{" "}
+                Anuncios reales,{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-400 to-purple-500">
-                  velocidad de IA.
+                  hechos para que te escriban.
                 </span>
               </h2>
             </div>
@@ -1665,7 +1698,7 @@ export default function WalyMarketingLanding() {
             >
               No hacemos videos bonitos.{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-purple-400">
-                Construimos máquinas de clientes.
+                Hacemos que tus clientes te escriban.
               </span>
             </h2>
           </div>
@@ -1731,25 +1764,25 @@ export default function WalyMarketingLanding() {
             <ZeroGravity amplitude={4} duration={4.6} rotateRange={0}>
               <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.22em] text-purple-300 mb-4 px-4 py-1.5 rounded-full bg-purple-500/15 border border-purple-400/30">
                 <Zap className="w-3.5 h-3.5 text-cyan-300" />
-                Ofertas Especiales de Temporada
+                Planes y precios
               </span>
             </ZeroGravity>
             <h2
               style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
               className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-5"
             >
-              Inversión inteligente,{" "}
+              Más anuncios,{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-blue-400 to-purple-400">
-                retorno explosivo.
+                más clientes escribiéndote.
               </span>
             </h2>
             <p className="text-zinc-400 text-base sm:text-lg">
-              Selecciona el paquete ideal para tu negocio y hablemos hoy mismo
-              por WhatsApp para iniciar producción.
+              Elige tu plan y escríbenos por WhatsApp. Empezamos en cuanto nos
+              envíes tu logo, tus precios y tus fotos o videos.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-7 items-stretch">
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 lg:gap-6 items-stretch">
             {PRICING_PLANS.map((plan, index) => {
               const isFeatured = Boolean(plan.featured);
               return (
@@ -1758,7 +1791,7 @@ export default function WalyMarketingLanding() {
                   style={{
                     y: isFeatured ? centerCardParallax : sideCardsParallax,
                   }}
-                  className={isFeatured ? "lg:-mt-6 lg:mb-6 z-20" : "z-10"}
+                  className={isFeatured ? "xl:-mt-6 xl:mb-6 z-20" : "z-10"}
                 >
                   <ZeroGravity
                     amplitude={isFeatured ? 8 : 6}
@@ -1821,7 +1854,7 @@ export default function WalyMarketingLanding() {
                               {plan.summary}
                             </p>
 
-                            <div className="pb-7 mb-7 border-b border-white/10 flex items-baseline gap-2">
+                            <div className="pb-7 mb-7 border-b border-white/10 flex flex-wrap items-baseline gap-x-2 gap-y-1">
                               <span
                                 style={{
                                   fontFamily:
@@ -1859,6 +1892,11 @@ export default function WalyMarketingLanding() {
                                 </li>
                               ))}
                             </ul>
+
+                            <p className="text-xs text-zinc-300 leading-relaxed mb-8 rounded-xl bg-black/55 border border-white/10 px-3.5 py-3">
+                              <span className="font-semibold text-cyan-200">Ideal para: </span>
+                              {plan.idealFor}
+                            </p>
                           </div>
 
                           <ZeroGravity amplitude={2.5} duration={4.2} rotateRange={0}>
@@ -1889,6 +1927,34 @@ export default function WalyMarketingLanding() {
                 </motion.div>
               );
             })}
+          </div>
+
+          {/* Extras para ampliar cualquier paquete + aviso de pauta */}
+          <div className="mt-14 rounded-3xl glass-panel border border-white/10 p-6 sm:p-8">
+            <div className="flex items-center gap-2 mb-5">
+              <Plus className="w-4 h-4 text-cyan-300" />
+              <h3 className="text-sm font-mono uppercase tracking-[0.18em] text-cyan-200">
+                Extras para cualquier paquete
+              </h3>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+              {PLAN_EXTRAS.map((extra) => (
+                <div
+                  key={extra.label}
+                  className="rounded-2xl bg-white/[0.04] border border-white/10 px-4 py-3.5 flex flex-col gap-1"
+                >
+                  <span className="text-sm text-zinc-200">{extra.label}</span>
+                  <span className="text-base font-semibold text-white">{extra.price} COP</span>
+                </div>
+              ))}
+            </div>
+            <p className="mt-5 text-xs sm:text-sm text-zinc-400">
+              <span className="font-semibold text-amber-200">Importante:</span> los precios
+              son por la producción y la gestión. La pauta (lo que cobra Facebook/Instagram
+              por mostrar tus anuncios) no está incluida: la pagas directamente a Meta.
+              Sugerimos empezar con $10.000 a $15.000 diarios; por ejemplo, $15.000 durante
+              7 días son $105.000.
+            </p>
           </div>
 
           {/* Sello de Garantía, Cupos de Temporada y Medios de Pago */}
@@ -1930,16 +1996,16 @@ export default function WalyMarketingLanding() {
             >
               ¿Listo para{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-emerald-300 to-purple-400">
-                reventar tus ventas
+                que tus clientes te escriban
               </span>{" "}
-              esta temporada?
+              todos los días?
             </h2>
 
             <p className="relative z-10 text-zinc-300/90 text-base sm:text-lg max-w-xl mx-auto mb-12">
               Escríbenos ahora al{" "}
               <span className="text-white font-semibold">{WHATSAPP_DISPLAY}</span>{" "}
-              y recibe asesoría personalizada para lanzar tus videos con IA y tu
-              embudo de alta conversión.
+              y te decimos qué plan le sirve a tu negocio para empezar a recibir
+              mensajes de clientes.
             </p>
 
             <div className="relative z-10 inline-flex items-center justify-center">
@@ -1948,7 +2014,7 @@ export default function WalyMarketingLanding() {
                   <span className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-r from-emerald-400 via-cyan-400 to-emerald-500 blur-xl opacity-45 animate-pulse" />
                   <a
                     href={getWhatsAppLink(
-                      "¡Hola Waly Marketing! Estoy listo para reventar mis ventas esta temporada. Quiero cotizar mis videos con IA y embudo."
+                      "¡Hola Waly Marketing! Quiero que más clientes me escriban por WhatsApp. ¿Qué plan me recomiendan para mi negocio?"
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -1966,8 +2032,8 @@ export default function WalyMarketingLanding() {
 
           <div className="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500 px-2">
             <p>
-              © {new Date().getFullYear()} Waly Marketing. Producción
-              Cinematográfica con IA & Embudos de Alta Conversión.
+              © {new Date().getFullYear()} Waly Marketing. Anuncios en video y flyers para que
+              tus clientes te escriban por WhatsApp.
             </p>
             <div className="flex items-center gap-6 text-zinc-400">
               <a href="#reel" className="hover:text-cyan-300 transition-colors">

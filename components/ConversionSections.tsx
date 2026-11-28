@@ -31,7 +31,7 @@ const COMPARISON_ROWS = [
   {
     criterion: "Tiempo de entrega",
     traditional: "2 a 4 semanas entre rodaje y edición",
-    waly: "48 a 72 horas hábiles listo para publicar",
+    waly: "Desde 48 horas, listo para publicar",
   },
   {
     criterion: "Inversión promedio",
@@ -41,17 +41,17 @@ const COMPARISON_ROWS = [
   {
     criterion: "Logística y productos",
     traditional: "Enviar inventario físico, alquilar locación y actores",
-    waly: "Solo fotos desde tu celular o recreación 100 % con IA",
+    waly: "Tus fotos y videos de celular o imágenes de apoyo",
   },
   {
     criterion: "Estrategia comercial",
     traditional: "Video estético sin estructura de conversión",
-    waly: "Guion neuro-persuasivo + llamado directo a WhatsApp",
+    waly: "Textos de venta y botón directo para que te escriban por WhatsApp",
   },
   {
     criterion: "Pruebas en Meta Ads",
     traditional: "Cambiar una toma obliga a grabar todo de nuevo",
-    waly: "Múltiples ganchos y ángulos A/B para escalar ROAS",
+    waly: "Varios ganchos para probar cuál trae más mensajes",
   },
 ];
 
@@ -62,20 +62,20 @@ export function ComparisonSection() {
         <div className="text-center max-w-3xl mx-auto mb-14">
           <span className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-[0.22em] text-cyan-300 mb-4 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/25">
             <Sparkles className="w-3.5 h-3.5" />
-            Ventaja Injusta para tu Negocio
+            Productora tradicional vs. Waly
           </span>
           <h2
             style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
             className="text-3xl sm:text-5xl font-bold tracking-tight text-white mb-4"
           >
-            ¿Por qué las marcas migran al{" "}
+            ¿Por qué los negocios prefieren{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-400 to-purple-400">
-              Cine Comercial con IA?
+              anuncios rápidos y listos para vender?
             </span>
           </h2>
           <p className="text-zinc-400 text-sm sm:text-base">
-            Obtienes el impacto visual de una gran productora sin pagar costos
-            inflados ni perder semanas esperando entregas.
+            Anuncios que se ven profesionales y llevan a tus clientes a WhatsApp, sin
+            pagar una productora ni esperar semanas.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export function ComparisonSection() {
             </div>
             <div className="col-span-5 text-cyan-300 font-semibold flex items-center gap-2">
               <Check className="w-4 h-4 text-emerald-400" />
-              Waly Marketing (IA + Embudos)
+              Waly Marketing
             </div>
           </div>
 
@@ -177,7 +177,7 @@ export function ResultsSocialProofSection() {
           </div>
           <p className="max-w-md text-zinc-400 text-sm sm:text-base">
             Desde comercios locales en Colombia hasta clínicas estéticas en
-            Estados Unidos utilizan nuestros creativos para dominar su pauta.
+            Estados Unidos usan nuestros anuncios para que sus clientes les escriban.
           </p>
         </div>
 
@@ -259,12 +259,12 @@ export function GuaranteeAndPaymentsBar() {
             style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
             className="text-lg sm:text-xl font-bold text-white mb-1.5"
           >
-            Apruebas el guion antes de producir + ronda de ajustes incluida
+            Apruebas la idea antes de producir + rondas de cambios incluidas
           </h4>
           <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed">
-            Trabajamos con cupos semanales controlados en temporada alta para
-            cumplir nuestra promesa de entrega ágil en{" "}
-            <span className="text-zinc-200 font-medium">48 a 72 horas hábiles</span>.
+            Trabajamos con cupos semanales para cumplir las entregas: desde{" "}
+            <span className="text-zinc-200 font-medium">48 horas</span>, contadas
+            desde que recibimos tu material completo.
           </p>
         </div>
       </div>
@@ -287,7 +287,7 @@ export function GuaranteeAndPaymentsBar() {
         </div>
         <p className="text-[11px] text-zinc-500 mt-3 flex items-center gap-1.5">
           <Clock className="w-3.5 h-3.5 text-cyan-400" />
-          Inicio inmediato una vez confirmado tu cupo por WhatsApp.
+          Flash se paga por adelantado; los demás planes, 50 % al iniciar y 50 % antes de la entrega final.
         </p>
       </div>
     </div>
@@ -322,31 +322,40 @@ const BUSINESS_NICHES = [
 
 const GOALS = [
   {
-    id: "validar",
-    label: "Probar rápido con 1 Video Ganador",
-    planName: "Impulso Navideño",
+    id: "probar",
+    label: "Probar con la promo de esta semana",
+    planName: "Flash",
     price: "$100.000 COP",
     valueNum: 100000,
     reason:
-      "Perfecto para lanzar tu oferta esta misma semana en Reels, estados y anuncios con mínima inversión.",
+      "2 videos de 15 s + 3 flyers con textos de venta, listos en 48 horas para que tus clientes te escriban por tu promo de esta semana.",
   },
   {
-    id: "escalar",
-    label: "Multiplicar mensajes con Meta Ads",
-    planName: "Campaña Waly",
-    price: "$450.000 COP",
-    valueNum: 450000,
+    id: "mes",
+    label: "Que me escriban todo el mes",
+    planName: "Impulso",
+    price: "$220.000 COP",
+    valueNum: 220000,
     reason:
-      "La combinación más rentable: 3 ángulos de video distintos + copy + configuración experta de tu pauta hacia WhatsApp.",
+      "4 videos + 6 flyers y 2 ganchos distintos para ver cuál trae más mensajes: material para 2 semanas de anuncios.",
   },
   {
-    id: "ecosistema",
-    label: "Sistema Completo (5 Videos + Web + Pauta)",
-    planName: "Ecosistema Digital",
-    price: "$1.200.000 COP",
-    valueNum: 1200000,
+    id: "lanzamiento",
+    label: "Lanzar un producto o abrir mi negocio",
+    planName: "Vende Más",
+    price: "$350.000 COP",
+    valueNum: 350000,
     reason:
-      "Ideal para marcas decididas a dominar su nicho con página de alta conversión, 5 creativos y gestión continua.",
+      "7 videos (uno de 30 s), 9 flyers y 6 textos con 2 enfoques distintos para llenar tu WhatsApp en el lanzamiento.",
+  },
+  {
+    id: "mensual",
+    label: "Tener anuncios activos todos los meses",
+    planName: "Negocio Activo (mensual)",
+    price: "$900.000 COP/mes",
+    valueNum: 900000,
+    reason:
+      "10 videos + 12 flyers cada mes y gestión de Meta Ads hacia tu WhatsApp, con resumen semanal e informe mensual.",
   },
 ];
 
@@ -371,7 +380,7 @@ export function CampaignRecommenderSection() {
               style={{ fontFamily: "'Clash Display', var(--font-inter), sans-serif" }}
               className="text-2xl sm:text-4xl font-bold text-white mb-2"
             >
-              Descubre qué paquete y estilo necesita tu negocio
+              Descubre qué plan necesita tu negocio
             </h2>
             <p className="text-zinc-400 text-sm">
               Selecciona tu rubro y tu objetivo para armar tu recomendación a
@@ -495,23 +504,27 @@ export function CampaignRecommenderSection() {
 const FAQ_ITEMS = [
   {
     q: "¿Necesito enviar mis productos físicos o grabarme frente a cámara?",
-    a: "No es necesario. Podemos trabajar únicamente con fotografías tomadas desde tu celular, capturas de tu página/catálogo o generar voceros, escenarios e iluminación 100 % con Inteligencia Artificial hiperrealista.",
+    a: "No. Trabajamos con los videos y fotos que tomes con tu celular, capturas de tu catálogo o imágenes de apoyo generadas con IA. Las imágenes generadas son de apoyo visual y no representan fielmente tu producto real. No incluye grabación presencial.",
   },
   {
     q: "¿En cuánto tiempo entregan mis videos y campañas?",
-    a: "El paquete Impulso Navideño se entrega entre 48 y 72 horas hábiles tras definir el ángulo del guion. Campaña Waly (3 videos + configuración Meta Ads) toma de 3 a 5 días hábiles, y el Ecosistema Digital completo entre 5 y 7 días hábiles.",
+    a: "Flash se entrega en 48 horas, Impulso en 72 horas y Vende Más en 5 días hábiles. En el plan mensual Negocio Activo tienes prioridad: 24 a 48 horas por pieza. Los tiempos cuentan desde que recibimos tu material completo: logo, precios, promociones y fotos o videos.",
   },
   {
-    q: "¿El precio de Campaña Waly o Ecosistema incluye el dinero que cobra Facebook/Meta?",
-    a: "Nuestros paquetes cubren toda la producción creativa, guiones, configuración técnica, segmentación y estructura estratégica. El presupuesto publicitario (lo que inviertes en circulación dentro de Meta Ads) se paga directamente desde tu cuenta publicitaria para total transparencia; puedes iniciar desde $20.000–$30.000 COP diarios.",
+    q: "¿El precio incluye lo que cobra Facebook/Instagram por mostrar los anuncios?",
+    a: "No. Nuestros planes cubren la producción y, según el plan, la configuración o gestión de tus campañas. La pauta la pagas directamente a Meta desde tu cuenta. Sugerimos empezar con $10.000 a $15.000 diarios (por ejemplo, $15.000 durante 7 días son $105.000). La gestión no garantiza ventas: los resultados dependen de tu oferta, el presupuesto y la atención por WhatsApp.",
   },
   {
     q: "¿Qué pasa si quiero ajustar algún texto, escena o locución del video?",
-    a: "Primero validamos contigo la idea y estructura del guion antes de renderizar. Además, todos nuestros paquetes incluyen ronda de ajustes sobre textos, ritmo o detalles visuales para que quedes 100 % satisfecho.",
+    a: "Primero apruebas la idea antes de producir. Flash e Impulso incluyen 1 ronda de cambios y Vende Más 2 rondas, siempre que se respete la idea aprobada. Los cambios adicionales se cotizan aparte.",
   },
   {
     q: "¿Trabajan también con negocios fuera de mi ciudad o en otros países?",
-    a: "¡Sí! Todo el proceso es 100 % digital y ágil por WhatsApp. Hemos producido piezas para negocios en Bogotá, Medellín, Huila y toda Colombia, así como campañas en español e inglés para clínicas y empresas en Miami y Houston (EE. UU.).",
+    a: "¡Sí! Todo el proceso es 100 % digital y por WhatsApp. Hemos producido piezas para negocios en Bogotá, Medellín, Huila y toda Colombia, así como campañas en español e inglés para clínicas y empresas en Miami y Houston (EE. UU.).",
+  },
+  {
+    q: "¿Cómo es el pago?",
+    a: "El plan Flash se paga por adelantado. Impulso, Vende Más y Negocio Activo se pagan 50 % al iniciar y 50 % antes de entregar los archivos finales. Aceptamos Bancolombia, Nequi, Daviplata, Bre-B/PSE y, desde el exterior, Zelle o PayPal.",
   },
 ];
 

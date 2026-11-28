@@ -3,10 +3,10 @@ import MetaPixel from "@/components/MetaPixel";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://walymarketing.com"),
-  title: "Waly Marketing | Videos Cinematográficos con IA & Embudos Meta Ads",
+  metadataBase: new URL("https://waly-marketing.pages.dev"),
+  title: "Waly Marketing | Anuncios para que tus clientes te escriban por WhatsApp",
   description:
-    "Hacemos que tu negocio sea imposible de ignorar. Producción de video comercial con IA en 48–72h, UGC de alta retención, campañas navideñas y embudos de venta a WhatsApp.",
+    "Anuncios en video y flyers para que tus clientes te escriban por WhatsApp. Listos para Reels, TikTok y Estados desde $100.000 COP, entregados en 48 horas.",
   keywords: [
     "videos con inteligencia artificial",
     "agencia meta ads colombia",
@@ -16,18 +16,18 @@ export const metadata: Metadata = {
     "waly marketing",
   ],
   openGraph: {
-    title: "Waly Marketing — Hacemos que tu negocio sea imposible de ignorar",
+    title: "Waly Marketing — Anuncios que hacen que tus clientes te escriban por WhatsApp",
     description:
-      "Videos comerciales nivel cine con IA en 48–72h y embudos de alta conversión directo a tu WhatsApp (+57 302 232 3472).",
+      "Videos y flyers listos para publicar desde $100.000 COP, con textos que venden y botón directo a tu WhatsApp (+57 302 232 3472).",
     locale: "es_CO",
     type: "website",
     siteName: "Waly Marketing",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Waly Marketing | Producción Cinematográfica con IA & Embudos",
+    title: "Waly Marketing | Anuncios para que te escriban por WhatsApp",
     description:
-      "Calidad de Hollywood, velocidad de IA. Conoce nuestro portafolio real y paquetes desde $100.000 COP.",
+      "Videos y flyers listos en 48 horas. Conoce nuestro portafolio real y planes desde $100.000 COP.",
   },
   applicationName: "Waly Marketing",
   appleWebApp: {

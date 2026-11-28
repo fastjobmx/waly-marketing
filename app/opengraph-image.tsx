@@ -58,7 +58,7 @@ export default async function OpenGraphImage() {
               letterSpacing: "0.06em",
             }}
           >
-            VIDEO IA • UGC • META ADS
+            VIDEOS • FLYERS • META ADS
           </div>
         </div>
 
@@ -75,7 +75,7 @@ export default async function OpenGraphImage() {
               flexWrap: "wrap",
             }}
           >
-            <span>Hacemos que tu negocio sea&nbsp;</span>
+            <span>Anuncios que hacen que&nbsp;</span>
             <span
               style={{
                 backgroundImage: "linear-gradient(90deg, #67e8f9, #60a5fa, #c084fc)",
@@ -83,7 +83,7 @@ export default async function OpenGraphImage() {
                 color: "transparent",
               }}
             >
-              imposible de ignorar.
+              tus clientes te escriban.
             </span>
           </div>
 
@@ -95,8 +95,8 @@ export default async function OpenGraphImage() {
               lineHeight: 1.35,
             }}
           >
-            Producción cinematográfica con Inteligencia Artificial y embudos de
-            alta conversión directo a tu WhatsApp.
+            Videos y flyers listos para Reels, TikTok y Estados, con textos que
+            venden y botón directo a tu WhatsApp.
           </div>
         </div>
 
@@ -111,7 +111,7 @@ export default async function OpenGraphImage() {
           }}
         >
           <div style={{ display: "flex", gap: "24px", fontSize: "20px", color: "#a1a1aa" }}>
-            <span>• Entrega 48-72h</span>
+            <span>• Entrega desde 48 h</span>
             <span>• +36 Casos Reales</span>
             <span>• Desde $100.000 COP</span>
           </div>
