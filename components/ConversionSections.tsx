@@ -319,7 +319,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "¿Puedo pedir un solo video, uno más largo o solo la campaña de Meta Ads?",
-    a: "Sí. En el cotizador inteligente puedes armar tu pedido a la medida: un video de 15 s, uno de 60 s, un video explicativo, la edición de algo que grabaste, un video largo para YouTube o solo la configuración de tus anuncios. Te muestra el precio al instante y te avisa si te sale mejor un plan.",
+    a: "Sí. En el cotizador inteligente puedes armar tu pedido a la medida: un video de hasta 40 s, uno más largo de 60 o 90 s, un video explicativo, la edición de algo que grabaste, un video largo para YouTube o solo la configuración de tus anuncios. Te muestra el precio al instante y te avisa si te sale mejor un plan.",
   },
   {
     q: "¿Cómo es el pago?",

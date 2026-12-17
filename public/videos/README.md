@@ -1,4 +1,4 @@
-# Portafolio Curado — Waly Marketing (45 Producciones Verificadas)
+# Portafolio Curado — Waly Marketing (44 Producciones Verificadas)
 
 Todos los videos fueron revisados fotograma a fotograma, descartando borradores, grabaciones de pantalla y material no comercial, e incorporando posters HD en `public/posters/` para carga instantánea sin cuadros negros.
 
@@ -25,7 +25,6 @@ Todos los videos fueron revisados fotograma a fotograma, descartando borradores,
 
 ## 4. UGC, Influencers IA & Embudos (9)
 - `influencer-tiendia-hd.mp4` — Influencer IA Full HD en Terraza (Burbujas de Chat & Demo Móvil)
-- `vocero-estudio-tienda.mp4` — Vocero Masculino en Estudio (Embudos & Catálogo Digital)
 - `influencer-boutique-live.mp4` — Presentadora en Boutique (Pedidos Ordenados a WhatsApp)
 - `viral-cerebro-digital-pas.mp4` — Embudo Google Maps a WhatsApp (Infografía Isométrica 3D)
 - `embudo-chat-ui-pro.mp4` — Motion UI de Conversión (Simulación de Cierre en Vivo)

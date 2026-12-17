@@ -224,7 +224,7 @@ function CosmicMeshOrbs() {
 }
 
 /* ============================================================================
-   CATÁLOGO CURADO: 45 PRODUCCIONES VERIFICADAS CON POSTERS WEBP
+   CATÁLOGO CURADO: 44 PRODUCCIONES VERIFICADAS CON POSTERS WEBP
    ============================================================================ */
 type ReelCategory =
   | "todos"
@@ -585,20 +585,6 @@ const PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     featuredTag: "VIRAL UGC",
   },
   {
-    id: "ugc-02",
-    title: "Vocero en Estudio — Sistema de Ventas para Redes",
-    duration: "0:59",
-    category: "ugc",
-    categoryLabel: "UGC & EMBUDOS IA",
-    styleName: "Spokesperson Masculino + Píldoras Interactivas",
-    styleHighlights: ["Estudio de Lujo", "Automatización Chat", "Alta Autoridad"],
-    styleDescription:
-      "Presentador carismático en set cálido con iluminación arquitectónica y tarjetas flotantes de beneficios que invitan a comentar una palabra clave para activar el embudo.",
-    videoSrc: "/videos/vocero-estudio-tienda.mp4",
-    posterSrc: "/posters/vocero-estudio-tienda.webp",
-    palette: "from-amber-500/30 via-slate-950/60 to-[#07070c]",
-  },
-  {
     id: "ugc-03",
     title: "Boutique Fashion — Pedidos Listos en tu Celular",
     duration: "0:27",
@@ -912,7 +898,7 @@ const INITIAL_FEATURED_IDS = new Set([
   "ugc-01",
   "mar-06",
   "com-06",
-  "ugc-02",
+  "mar-05",
 ]);
 
 /* 4 Pantallas Flotantes 3D del Hero (usan micro-previews de ~350KB para carga en <150ms) */
@@ -1010,7 +996,7 @@ const PRICING_PLANS: PricingPlan[] = [
     idealFor: "Restaurantes, tiendas de ropa, salones de belleza y gimnasios.",
     featured: false,
     features: [
-      "4 videos anuncio de 15 s en vertical 9:16 (Reels, TikTok y Estados)",
+      "4 videos anuncio de hasta 40 s en vertical 9:16 (Reels, TikTok y Estados)",
       "Hechos con las fotos y videos que grabas con tu celular",
       "Voz en off, subtítulos grandes, música y botón para escribirte por WhatsApp",
       "Textos de venta incluidos, no solo edición",
@@ -1018,7 +1004,7 @@ const PRICING_PLANS: PricingPlan[] = [
     ],
     ctaText: "Quiero el plan Flash",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero mi cupo del plan *Flash ($100.000 COP)*: 4 videos de 15 s con mi material + textos de venta.",
+      "¡Hola Waly Marketing! Quiero mi cupo del plan *Flash ($100.000 COP)*: 4 videos de hasta 40 s con mi material + textos de venta.",
   },
   {
     name: "Impulso",
@@ -1030,7 +1016,7 @@ const PRICING_PLANS: PricingPlan[] = [
     idealFor: "Negocios con 2 promos al mes o que necesitan anuncios para 2 semanas.",
     featured: false,
     features: [
-      "6 videos de 15 a 20 s",
+      "6 videos de hasta 40 s",
       "2 versiones del mismo video con gancho distinto para ver cuál trae más mensajes",
       "6 flyers: 2 cuadrados y 4 verticales",
       "6 textos para la publicación y para responder por WhatsApp",
@@ -1050,7 +1036,7 @@ const PRICING_PLANS: PricingPlan[] = [
     idealFor: "Lanzamientos, aperturas, Black Friday, Día de la Madre y temporadas.",
     featured: true,
     features: [
-      "8 videos de 15 s + 1 video principal de 30 s",
+      "8 videos de hasta 40 s + 1 video principal de hasta 60 s",
       "Uno de ellos tipo antes / después o testimonio, según tu material",
       "9 flyers: 3 para Feed y 6 verticales",
       "6 textos con llamado a escribirte y 2 enfoques distintos para probar",
@@ -1071,7 +1057,7 @@ const PRICING_PLANS: PricingPlan[] = [
     idealFor: "Restaurantes, clínicas estéticas y tiendas con catálogo constante.",
     featured: false,
     features: [
-      "14 videos de 15 s y 12 flyers cada mes",
+      "14 videos de hasta 40 s y 12 flyers cada mes",
       "Gestión de Meta Ads: hasta 2 campañas activas hacia tu WhatsApp",
       "Revisión y optimización 2 veces por semana",
       "Resumen semanal por WhatsApp e informe mensual de resultados",
@@ -1085,7 +1071,7 @@ const PRICING_PLANS: PricingPlan[] = [
 ];
 
 const PLAN_EXTRAS = [
-  { label: "Video extra de 15 s", price: "$39.000" },
+  { label: "Video extra de hasta 40 s", price: "$39.000" },
   { label: "Flyer extra", price: "$15.000" },
   { label: "Guion con voz humana real", price: "desde $49.000" },
   { label: "Configuración y lanzamiento de campaña Meta Ads", price: "$150.000" },

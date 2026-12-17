@@ -108,7 +108,7 @@ const PRESETS: { id: string; label: string; build: () => QuoteState }[] = [
   {
     id: "uno",
     label: "Un solo video",
-    build: () => ({ ...baseState(), lines: [newLine("anuncio", "15")] }),
+    build: () => ({ ...baseState(), lines: [newLine("anuncio", "40")] }),
   },
   {
     id: "largo",
@@ -133,7 +133,7 @@ const PRESETS: { id: string; label: string; build: () => QuoteState }[] = [
     label: "Promo con anuncios",
     build: () => ({
       ...baseState(),
-      lines: [newLine("anuncio", "15", 4)],
+      lines: [newLine("anuncio", "40", 4)],
       graphics: { ...emptyGraphics(), flyer: 3 },
       meta: { ...emptyMeta(), config: true },
       dailyBudget: 15000,
@@ -306,9 +306,9 @@ function computeQuote(s: QuoteState) {
   for (const line of s.lines) {
     const type = VIDEO_TYPES.find((t) => t.id === line.typeId)!;
     const dur = type.durations.find((d) => d.id === line.durationId) ?? type.durations[0];
-    const isAdLike = line.typeId === "anuncio" || line.typeId === "testimonio";
-    if (isAdLike && dur.seconds <= 15) shortVideos += line.qty;
-    else if (isAdLike && dur.seconds <= 30) videos30 += line.qty;
+    const isAdLike = line.typeId === "anuncio" || line.typeId === "testimonio" || line.typeId === "edicion";
+    if (isAdLike && dur.seconds <= 40) shortVideos += line.qty;
+    else if (isAdLike && dur.seconds <= 60) videos30 += line.qty;
     else {
       uncoveredVideo = true;
       continue;
@@ -482,7 +482,7 @@ function StepTitle({ n, icon: Icon, children }: { n: number; icon: React.Element
 export default function SmartQuoteSection() {
   const [state, setState] = useState<QuoteState>(() => ({
     ...baseState(),
-    lines: [newLine("anuncio", "15")],
+    lines: [newLine("anuncio", "40")],
   }));
   const [activePreset, setActivePreset] = useState<string | null>("uno");
   const sectionRef = useRef<HTMLElement>(null);

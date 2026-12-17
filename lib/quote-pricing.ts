@@ -42,9 +42,9 @@ export const VIDEO_TYPES: VideoType[] = [
     unit: "video",
     allowsAddons: true,
     durations: [
-      { id: "15", label: "15 s", seconds: 15, price: 39000, days: 2 },
-      { id: "30", label: "30 s", seconds: 30, price: 65000, days: 2 },
-      { id: "60", label: "60 s", seconds: 60, price: 110000, days: 3 },
+      { id: "40", label: "Hasta 40 s", seconds: 40, price: 39000, days: 2 },
+      { id: "60", label: "Hasta 60 s", seconds: 60, price: 65000, days: 2 },
+      { id: "90", label: "Hasta 90 s", seconds: 90, price: 110000, days: 3 },
     ],
   },
   {
@@ -54,9 +54,9 @@ export const VIDEO_TYPES: VideoType[] = [
     unit: "video",
     allowsAddons: true,
     durations: [
-      { id: "15", label: "15 s", seconds: 15, price: 50000, days: 2 },
-      { id: "30", label: "30 s", seconds: 30, price: 75000, days: 3 },
-      { id: "60", label: "60 s", seconds: 60, price: 120000, days: 3 },
+      { id: "40", label: "Hasta 40 s", seconds: 40, price: 50000, days: 2 },
+      { id: "60", label: "Hasta 60 s", seconds: 60, price: 75000, days: 3 },
+      { id: "90", label: "Hasta 90 s", seconds: 90, price: 120000, days: 3 },
     ],
   },
   {
@@ -66,9 +66,9 @@ export const VIDEO_TYPES: VideoType[] = [
     unit: "video",
     allowsAddons: true,
     durations: [
-      { id: "15", label: "15 s", seconds: 15, price: 70000, days: 3 },
-      { id: "30", label: "30 s", seconds: 30, price: 110000, days: 3 },
-      { id: "60", label: "60 s", seconds: 60, price: 180000, days: 4 },
+      { id: "40", label: "Hasta 40 s", seconds: 40, price: 90000, days: 3 },
+      { id: "60", label: "Hasta 60 s", seconds: 60, price: 130000, days: 3 },
+      { id: "90", label: "Hasta 90 s", seconds: 90, price: 180000, days: 4 },
     ],
   },
   {
@@ -91,9 +91,9 @@ export const VIDEO_TYPES: VideoType[] = [
     unit: "video",
     allowsAddons: true,
     durations: [
-      { id: "30", label: "Hasta 30 s", seconds: 30, price: 45000, days: 2 },
-      { id: "60", label: "Hasta 60 s", seconds: 60, price: 70000, days: 2 },
-      { id: "90", label: "Hasta 90 s", seconds: 90, price: 95000, days: 3 },
+      { id: "40", label: "Hasta 40 s", seconds: 40, price: 39000, days: 2 },
+      { id: "60", label: "Hasta 60 s", seconds: 60, price: 60000, days: 2 },
+      { id: "90", label: "Hasta 90 s", seconds: 90, price: 90000, days: 3 },
     ],
   },
   {
@@ -196,7 +196,7 @@ export const INCLUDED_ROUNDS = 1;
 export const RUSH_SURCHARGE = 0.3;
 /** Urgente solo si el pedido tiene pocas piezas cortas */
 export const RUSH_MAX_PIECES = 3;
-export const RUSH_MAX_SECONDS = 30;
+export const RUSH_MAX_SECONDS = 40;
 /** Pedido mínimo de producción (videos + gráficas) */
 export const MIN_PRODUCTION = 50000;
 /** Por encima de este valor se paga 50 % al iniciar y 50 % antes de la entrega */

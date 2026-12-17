@@ -112,7 +112,7 @@ export default async function OpenGraphImage() {
         >
           <div style={{ display: "flex", gap: "24px", fontSize: "20px", color: "#a1a1aa" }}>
             <span>• Entrega desde 48 h</span>
-            <span>• +45 Casos Reales</span>
+            <span>• +44 Casos Reales</span>
             <span>• Desde $100.000 COP</span>
           </div>
 
