@@ -34,6 +34,7 @@ import {
 } from "lucide-react";
 import { trackVideoView, trackWhatsAppClick } from "@/lib/analytics";
 import SmartQuoteSection from "@/components/SmartQuote";
+import MoreServicesSection from "@/components/MoreServices";
 import {
   ComparisonSection,
   ResultsSocialProofSection,
@@ -45,9 +46,9 @@ const AntigravityScene = dynamic(() => import("@/components/AntigravityScene"), 
   ssr: false,
 });
 
-// Número oficial de WhatsApp de Waly Marketing (+57 302 232 3472)
-const WHATSAPP_NUMBER = "573022323472";
-const WHATSAPP_DISPLAY = "+57 302 232 3472";
+// Número oficial de WhatsApp de Waly Marketing (+57 324 409 4836)
+const WHATSAPP_NUMBER = "573244094836";
+const WHATSAPP_DISPLAY = "+57 324 409 4836";
 
 function getWhatsAppLink(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -1379,6 +1380,9 @@ export default function WalyMarketingLanding() {
               <a href="#paquetes" className="hover:text-cyan-300 transition-colors">
                 Paquetes
               </a>
+              <a href="#servicios" className="hover:text-cyan-300 transition-colors">
+                Servicios
+              </a>
               <a href="#cotizador" className="hover:text-cyan-300 transition-colors">
                 Cotizador
               </a>
@@ -2085,6 +2089,7 @@ export default function WalyMarketingLanding() {
       </section>
 
       {/* RECOMENDADOR INTERACTIVO DE CAMPAÑA + PREGUNTAS FRECUENTES */}
+      <MoreServicesSection />
       <SmartQuoteSection />
       <FaqSection />
 

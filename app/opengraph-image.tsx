@@ -128,7 +128,7 @@ export default async function OpenGraphImage() {
               fontWeight: 800,
             }}
           >
-            WhatsApp +57 302 232 3472
+            WhatsApp +57 324 409 4836
           </div>
         </div>
       </div>

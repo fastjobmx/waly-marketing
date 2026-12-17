@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import { trackWhatsAppClick } from "@/lib/analytics";
 
-const WHATSAPP_NUMBER = "573022323472";
+const WHATSAPP_NUMBER = "573244094836";
 
 function buildWaLink(msg: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Waly Marketing — Anuncios que hacen que tus clientes te escriban por WhatsApp",
     description:
-      "Videos y flyers listos para publicar desde $100.000 COP, con textos que venden y botón directo a tu WhatsApp (+57 302 232 3472).",
+      "Videos y flyers listos para publicar desde $100.000 COP, con textos que venden y botón directo a tu WhatsApp (+57 324 409 4836).",
     locale: "es_CO",
     type: "website",
     siteName: "Waly Marketing",

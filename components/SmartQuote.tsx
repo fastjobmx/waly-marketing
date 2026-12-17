@@ -41,7 +41,7 @@ import {
   type MetaServiceId,
 } from "@/lib/quote-pricing";
 
-const WHATSAPP_NUMBER = "573022323472";
+const WHATSAPP_NUMBER = "573244094836";
 const waLink = (msg: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
 const cop = (n: number) => `$${Math.round(n).toLocaleString("es-CO")}`;
