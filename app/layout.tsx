@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://waly-marketing.pages.dev"),
   title: "Waly Marketing | Anuncios para que tus clientes te escriban por WhatsApp",
   description:
-    "Anuncios en video y flyers para que tus clientes te escriban por WhatsApp. Listos para Reels, TikTok y Estados desde $100.000 COP, entregados en 48 horas.",
+    "Anuncios en video y flyers para que tus clientes te escriban por WhatsApp. Tú grabas, nosotros editamos: 4 videos por $100.000 COP, listos para Reels, TikTok y Estados.",
   keywords: [
     "videos con inteligencia artificial",
     "agencia meta ads colombia",

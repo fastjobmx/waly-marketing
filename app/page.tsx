@@ -224,14 +224,15 @@ function CosmicMeshOrbs() {
 }
 
 /* ============================================================================
-   CATÁLOGO CURADO: 36 PRODUCCIONES VERIFICADAS CON POSTERS WEBP
+   CATÁLOGO CURADO: 45 PRODUCCIONES VERIFICADAS CON POSTERS WEBP
    ============================================================================ */
 type ReelCategory =
   | "todos"
   | "navidenos"
   | "clinicas"
   | "comerciales"
-  | "ugc";
+  | "ugc"
+  | "marcas";
 
 interface PortfolioVideo {
   id: string;
@@ -766,6 +767,136 @@ const PORTFOLIO_VIDEOS: PortfolioVideo[] = [
     posterSrc: "/posters/motion3d-pregunta-precio.webp",
     palette: "from-green-400/30 via-violet-950/55 to-[#07070c]",
   },
+
+  // ================= 5. MARCAS, PRODUCTO & CREADORES (9) =================
+  {
+    id: "mar-01",
+    title: "Pura Fruta — No es solo fruta, es Pura Fruta",
+    duration: "0:24",
+    category: "marcas",
+    categoryLabel: "MARCA & PRODUCTO",
+    styleName: "Comercial de Producto Big Bang",
+    styleHighlights: ["Explosión de Fruta", "Producto Heroico", "Cierre de Marca"],
+    styleDescription:
+      "El empaque de pulpa aparece en el espacio y estalla en mango, mora y maracuyá hasta formar un remolino de fruta que termina en la marca: un comercial de producto con acabado de gran campaña.",
+    videoSrc: "/videos/purafruta-big-bang.mp4",
+    posterSrc: "/posters/purafruta-big-bang.webp",
+    palette: "from-orange-500/35 via-red-950/50 to-[#07070c]",
+    featuredTag: "NUEVO",
+  },
+  {
+    id: "mar-02",
+    title: "Pura Fruta — Cuando Cartagena dice 35°",
+    duration: "0:20",
+    category: "marcas",
+    categoryLabel: "MARCA & PRODUCTO",
+    styleName: "Situación Local + Humor de Calor",
+    styleHighlights: ["Gancho Regional", "Gotas en Primer Plano", "Pedidos con Número"],
+    styleDescription:
+      "Arranca con el calor de Cartagena en primer plano, muestra la frustración y la resuelve con un jugo helado de pulpa. Cierra con el empaque y el número para pedir a domicilio.",
+    videoSrc: "/videos/purafruta-cartagena.mp4",
+    posterSrc: "/posters/purafruta-cartagena.webp",
+    palette: "from-sky-500/30 via-orange-950/45 to-[#07070c]",
+  },
+  {
+    id: "mar-03",
+    title: "Pura Fruta — ¿Qué sabor eres?",
+    duration: "0:23",
+    category: "marcas",
+    categoryLabel: "MARCA & PRODUCTO",
+    styleName: "Carrusel de Sabores + Pregunta al Público",
+    styleHighlights: ["Un Color por Sabor", "Tipografía Gigante", "Invita a Comentar"],
+    styleDescription:
+      "Mango, mora, lulo y níspero desfilan con su propio color y tipografía gigante; el cierre pregunta «¿cuál eres?» para que la gente comente y la marca gane alcance.",
+    videoSrc: "/videos/purafruta-sabores.mp4",
+    posterSrc: "/posters/purafruta-sabores.webp",
+    palette: "from-lime-400/30 via-purple-950/50 to-[#07070c]",
+  },
+  {
+    id: "mar-04",
+    title: "Pura Fruta — Así se hace la pulpa",
+    duration: "0:16",
+    category: "marcas",
+    categoryLabel: "MARCA & PRODUCTO",
+    styleName: "Proceso Real + Beneficios en Pantalla",
+    styleHighlights: ["Planta de Producción", "Sin Azúcar ni Conservantes", "Pídela a Domicilio"],
+    styleDescription:
+      "Muestra la pulpa saliendo de la planta hasta la licuadora y deja claros los beneficios (sin azúcar, sin conservantes, sin colorantes) antes de invitar a pedir.",
+    videoSrc: "/videos/purafruta-proceso.mp4",
+    posterSrc: "/posters/purafruta-proceso.webp",
+    palette: "from-yellow-400/35 via-amber-950/45 to-[#07070c]",
+  },
+  {
+    id: "mar-05",
+    title: "Pura Fruta — El raspao más fácil del mundo",
+    duration: "0:16",
+    category: "marcas",
+    categoryLabel: "MARCA & PRODUCTO",
+    styleName: "Receta Viral en 3 Pasos",
+    styleHighlights: ["Paso a Paso", "Macro de Textura", "14 Sabores"],
+    styleDescription:
+      "Receta rápida que la gente quiere guardar: rallar la pulpa congelada, leche condensada y listo. El producto queda como protagonista sin parecer anuncio.",
+    videoSrc: "/videos/purafruta-raspao.mp4",
+    posterSrc: "/posters/purafruta-raspao.webp",
+    palette: "from-rose-500/35 via-fuchsia-950/45 to-[#07070c]",
+  },
+  {
+    id: "mar-06",
+    title: "Pura Fruta — ¿15 minutos o 30 segundos?",
+    duration: "0:15",
+    category: "marcas",
+    categoryLabel: "MARCA & PRODUCTO",
+    styleName: "Versus con Cronómetro en Pantalla",
+    styleHighlights: ["Pantalla Dividida", "Cronómetros en Vivo", "Comparación Directa"],
+    styleDescription:
+      "Pantalla dividida con dos cronómetros: pelar y picar fruta contra licuar la pulpa. La diferencia de tiempo vende el producto sin necesidad de explicarlo.",
+    videoSrc: "/videos/purafruta-versus.mp4",
+    posterSrc: "/posters/purafruta-versus.webp",
+    palette: "from-emerald-500/30 via-yellow-950/40 to-[#07070c]",
+  },
+  {
+    id: "mar-07",
+    title: "Raúl Galezo — Jurado del Reinado de San Pacho",
+    duration: "0:22",
+    category: "marcas",
+    categoryLabel: "CREADOR & EVENTOS",
+    styleName: "Texto Cinético + Emojis 3D de Agencia",
+    styleHighlights: ["Titulares Animados", "Emojis 3D", "Ritmo de Agencia"],
+    styleDescription:
+      "Video grabado con celular en el evento y convertido en pieza de agencia: titulares gigantes animados, emojis 3D y cortes al ritmo de la música para la marca personal del creador.",
+    videoSrc: "/videos/raul-jurado-agencia.mp4",
+    posterSrc: "/posters/raul-jurado-agencia.webp",
+    palette: "from-violet-500/35 via-indigo-950/50 to-[#07070c]",
+    featuredTag: "NUEVO",
+  },
+  {
+    id: "mar-08",
+    title: "Raúl Galezo — ¿Quién elige a la reina?",
+    duration: "0:26",
+    category: "marcas",
+    categoryLabel: "CREADOR & EVENTOS",
+    styleName: "Presentación de Personajes + Tarjetas",
+    styleHighlights: ["Tarjetas de Jurado", "Titulares Dorados", "Historia del Evento"],
+    styleDescription:
+      "Presenta a los tres jurados con tarjetas de personaje y titulares dorados, y cuenta la historia del reinado de principio a fin con el material grabado en la mesa del jurado.",
+    videoSrc: "/videos/raul-quien-elige-reina.mp4",
+    posterSrc: "/posters/raul-quien-elige-reina.webp",
+    palette: "from-amber-500/30 via-purple-950/50 to-[#07070c]",
+  },
+  {
+    id: "mar-09",
+    title: "Raúl Galezo — Humor en la mesa del jurado",
+    duration: "0:28",
+    category: "marcas",
+    categoryLabel: "CREADOR & EVENTOS",
+    styleName: "Reacciones + Subtítulos Palabra a Palabra",
+    styleHighlights: ["Humor Natural", "Emojis de Reacción", "Subtítulos Dinámicos"],
+    styleDescription:
+      "Edición de humor con las reacciones reales del creador: subtítulos palabra a palabra, emojis en el momento justo y cortes rápidos que mantienen a la gente viendo hasta el final.",
+    videoSrc: "/videos/raul-humor-reacciones.mp4",
+    posterSrc: "/posters/raul-humor-reacciones.webp",
+    palette: "from-purple-500/30 via-stone-950/55 to-[#07070c]",
+  },
 ];
 
 const getPortfolioVideo = (id: string) =>
@@ -773,15 +904,15 @@ const getPortfolioVideo = (id: string) =>
 
 /* Selección balanceada de las 9 mejores piezas para carga inicial instantánea en "Todos" */
 const INITIAL_FEATURED_IDS = new Set([
+  "mar-01",
+  "mar-07",
   "nav-01",
   "com-01",
   "cli-01",
   "ugc-01",
-  "nav-02",
-  "com-02",
-  "cli-03",
-  "ugc-02",
+  "mar-06",
   "com-06",
+  "ugc-02",
 ]);
 
 /* 4 Pantallas Flotantes 3D del Hero (usan micro-previews de ~350KB para carga en <150ms) */
@@ -871,23 +1002,23 @@ interface PricingPlan {
 const PRICING_PLANS: PricingPlan[] = [
   {
     name: "Flash",
-    badge: "PARA PROBAR",
+    badge: "PROMO · SOLO 10 CUPOS",
     price: "$100.000",
     valueNum: 100000,
     currency: "COP · pago único",
-    summary: "Tu promo de esta semana lista para que los clientes te escriban por WhatsApp.",
+    summary: "Tú grabas, nosotros editamos: 4 anuncios listos para que los clientes te escriban por WhatsApp.",
     idealFor: "Restaurantes, tiendas de ropa, salones de belleza y gimnasios.",
     featured: false,
     features: [
-      "2 videos anuncio de 15 s en vertical 9:16 (Reels, TikTok y Estados)",
-      "3 flyers: 1 cuadrado para Feed y 2 verticales para Historias y Estados",
+      "4 videos anuncio de 15 s en vertical 9:16 (Reels, TikTok y Estados)",
+      "Hechos con las fotos y videos que grabas con tu celular",
       "Voz en off, subtítulos grandes, música y botón para escribirte por WhatsApp",
-      "Textos de venta incluidos, no solo diseño",
-      "Entrega en 48 h · 1 ronda de cambios",
+      "Textos de venta incluidos, no solo edición",
+      "Entrega en 48 a 72 h · 1 ronda de cambios",
     ],
     ctaText: "Quiero el plan Flash",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero el plan *Flash ($100.000 COP)*: 2 videos de 15 s + 3 flyers + textos de venta.",
+      "¡Hola Waly Marketing! Quiero mi cupo del plan *Flash ($100.000 COP)*: 4 videos de 15 s con mi material + textos de venta.",
   },
   {
     name: "Impulso",
@@ -899,15 +1030,15 @@ const PRICING_PLANS: PricingPlan[] = [
     idealFor: "Negocios con 2 promos al mes o que necesitan anuncios para 2 semanas.",
     featured: false,
     features: [
-      "4 videos de 15 a 20 s",
+      "6 videos de 15 a 20 s",
       "2 versiones del mismo video con gancho distinto para ver cuál trae más mensajes",
       "6 flyers: 2 cuadrados y 4 verticales",
-      "4 textos para la publicación y para responder por WhatsApp",
+      "6 textos para la publicación y para responder por WhatsApp",
       "Entrega en 72 h · 1 ronda de cambios",
     ],
     ctaText: "Quiero el plan Impulso",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero el plan *Impulso ($220.000 COP)*: 4 videos + 6 flyers + 2 ganchos para probar.",
+      "¡Hola Waly Marketing! Quiero el plan *Impulso ($220.000 COP)*: 6 videos + 6 flyers + 2 ganchos para probar.",
   },
   {
     name: "Vende Más",
@@ -919,7 +1050,7 @@ const PRICING_PLANS: PricingPlan[] = [
     idealFor: "Lanzamientos, aperturas, Black Friday, Día de la Madre y temporadas.",
     featured: true,
     features: [
-      "6 videos de 15 s + 1 video principal de 30 s",
+      "8 videos de 15 s + 1 video principal de 30 s",
       "Uno de ellos tipo antes / después o testimonio, según tu material",
       "9 flyers: 3 para Feed y 6 verticales",
       "6 textos con llamado a escribirte y 2 enfoques distintos para probar",
@@ -928,7 +1059,7 @@ const PRICING_PLANS: PricingPlan[] = [
     ],
     ctaText: "Quiero el plan Vende Más",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero el plan *Vende Más ($350.000 COP)*: 7 videos + 9 flyers + 6 textos para un lanzamiento.",
+      "¡Hola Waly Marketing! Quiero el plan *Vende Más ($350.000 COP)*: 9 videos + 9 flyers + 6 textos para un lanzamiento.",
   },
   {
     name: "Negocio Activo",
@@ -940,7 +1071,7 @@ const PRICING_PLANS: PricingPlan[] = [
     idealFor: "Restaurantes, clínicas estéticas y tiendas con catálogo constante.",
     featured: false,
     features: [
-      "10 videos de 15 s y 12 flyers cada mes",
+      "14 videos de 15 s y 12 flyers cada mes",
       "Gestión de Meta Ads: hasta 2 campañas activas hacia tu WhatsApp",
       "Revisión y optimización 2 veces por semana",
       "Resumen semanal por WhatsApp e informe mensual de resultados",
@@ -949,7 +1080,7 @@ const PRICING_PLANS: PricingPlan[] = [
     ],
     ctaText: "Quiero el plan Negocio Activo",
     whatsappMsg:
-      "¡Hola Waly Marketing! Quiero el plan mensual *Negocio Activo ($900.000 COP/mes)*: 10 videos + 12 flyers + gestión de Meta Ads.",
+      "¡Hola Waly Marketing! Quiero el plan mensual *Negocio Activo ($900.000 COP/mes)*: 14 videos + 12 flyers + gestión de Meta Ads.",
   },
 ];
 
@@ -1174,7 +1305,7 @@ export default function WalyMarketingLanding() {
     activeCategory === "todos"
       ? showAllInTodos
         ? PORTFOLIO_VIDEOS
-        : PORTFOLIO_VIDEOS.filter((v) => INITIAL_FEATURED_IDS.has(v.id))
+        : Array.from(INITIAL_FEATURED_IDS, getPortfolioVideo)
       : PORTFOLIO_VIDEOS.filter((v) => v.category === activeCategory);
 
   const heroRef = useRef<HTMLElement>(null);
@@ -1223,6 +1354,11 @@ export default function WalyMarketingLanding() {
       id: "ugc",
       label: "UGC, Influencers IA & Embudos",
       count: PORTFOLIO_VIDEOS.filter((v) => v.category === "ugc").length,
+    },
+    {
+      id: "marcas",
+      label: "Marcas, Producto & Creadores",
+      count: PORTFOLIO_VIDEOS.filter((v) => v.category === "marcas").length,
     },
   ];
 
@@ -1328,9 +1464,9 @@ export default function WalyMarketingLanding() {
           </h1>
 
           <p className="max-w-2xl mx-auto text-base sm:text-xl text-zinc-300 font-normal leading-relaxed mb-10">
-            Videos y flyers listos para Reels, TikTok y Estados, con textos que
-            venden y un botón directo a tu WhatsApp. Desde $100.000 COP, entregados
-            en 48 horas.
+            Tú grabas con tu celular y nosotros lo convertimos en anuncios para
+            Reels, TikTok y Estados, con textos que venden y un botón directo a tu
+            WhatsApp. 4 videos por $100.000 COP.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">

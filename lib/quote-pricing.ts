@@ -211,16 +211,16 @@ export const PLAN_BUNDLES = [
   {
     name: "Flash",
     price: 100000,
-    shortVideos: 2,
+    shortVideos: 4,
     videos30: 0,
-    flyers: 3,
+    flyers: 0,
     includesMonthlyMeta: false,
     hooks: 0,
   },
   {
     name: "Impulso",
     price: 220000,
-    shortVideos: 4,
+    shortVideos: 6,
     videos30: 0,
     flyers: 6,
     includesMonthlyMeta: false,
@@ -229,7 +229,7 @@ export const PLAN_BUNDLES = [
   {
     name: "Vende Más",
     price: 350000,
-    shortVideos: 6,
+    shortVideos: 8,
     videos30: 1,
     flyers: 9,
     includesMonthlyMeta: false,
@@ -238,7 +238,7 @@ export const PLAN_BUNDLES = [
   {
     name: "Negocio Activo (mensual)",
     price: 900000,
-    shortVideos: 10,
+    shortVideos: 14,
     videos30: 0,
     flyers: 12,
     includesMonthlyMeta: true,

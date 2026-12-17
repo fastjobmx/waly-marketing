@@ -303,7 +303,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "¿En cuánto tiempo entregan mis videos y campañas?",
-    a: "Flash se entrega en 48 horas, Impulso en 72 horas y Vende Más en 5 días hábiles. En el plan mensual Negocio Activo tienes prioridad: 24 a 48 horas por pieza. Los tiempos cuentan desde que recibimos tu material completo: logo, precios, promociones y fotos o videos.",
+    a: "Flash se entrega en 48 a 72 horas, Impulso en 72 horas y Vende Más en 5 días hábiles. En el plan mensual Negocio Activo tienes prioridad: 24 a 48 horas por pieza. Los tiempos cuentan desde que recibimos tu material completo: logo, precios, promociones y fotos o videos.",
   },
   {
     q: "¿El precio incluye lo que cobra Facebook/Instagram por mostrar los anuncios?",

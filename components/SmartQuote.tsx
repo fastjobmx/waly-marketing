@@ -45,6 +45,10 @@ const WHATSAPP_NUMBER = "573022323472";
 const waLink = (msg: string) =>
   `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
 const cop = (n: number) => `$${Math.round(n).toLocaleString("es-CO")}`;
+const planPieces = (p: { shortVideos: number; videos30: number; flyers: number }) => {
+  const videos = `${p.shortVideos + p.videos30} videos`;
+  return p.flyers > 0 ? `${videos} y ${p.flyers} flyers` : videos;
+};
 
 /* ============================================================================
    ESTADO DEL PEDIDO
@@ -129,7 +133,7 @@ const PRESETS: { id: string; label: string; build: () => QuoteState }[] = [
     label: "Promo con anuncios",
     build: () => ({
       ...baseState(),
-      lines: [newLine("anuncio", "15", 2)],
+      lines: [newLine("anuncio", "15", 4)],
       graphics: { ...emptyGraphics(), flyer: 3 },
       meta: { ...emptyMeta(), config: true },
       dailyBudget: 15000,
@@ -344,7 +348,7 @@ function computeQuote(s: QuoteState) {
 
     if (best) {
       const { plan, overflow, effective, compare } = best;
-      const piezas = `${plan.shortVideos + plan.videos30} videos y ${plan.flyers} flyers`;
+      const piezas = planPieces(plan);
       recommendation = {
         title: `Te conviene el plan ${plan.name}`,
         body: `Esas piezas sueltas suman ${cop(compare)}. Con el plan ${plan.name} (${cop(plan.price)})${
@@ -365,9 +369,9 @@ function computeQuote(s: QuoteState) {
         const { plan, compare } = upsell;
         recommendation = {
           title: `Por ${cop(plan.price - compare)} más: plan ${plan.name}`,
-          body: `En lugar de ${cop(compare)} por esas piezas, el plan ${plan.name} (${cop(plan.price)}) te da ${
-            plan.shortVideos + plan.videos30
-          } videos y ${plan.flyers} flyers con textos de venta: más anuncios para que te escriban.`,
+          body: `En lugar de ${cop(compare)} por esas piezas, el plan ${plan.name} (${cop(plan.price)}) te da ${planPieces(
+            plan
+          )} con textos de venta: más anuncios para que te escriban.`,
         };
       }
     }

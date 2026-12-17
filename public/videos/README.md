@@ -1,4 +1,4 @@
-# Portafolio Curado — Waly Marketing (36 Producciones Verificadas)
+# Portafolio Curado — Waly Marketing (45 Producciones Verificadas)
 
 Todos los videos fueron revisados fotograma a fotograma, descartando borradores, grabaciones de pantalla y material no comercial, e incorporando posters HD en `public/posters/` para carga instantánea sin cuadros negros.
 
@@ -45,3 +45,8 @@ Re-codificados a 720x1280 H.264 (CRF 25, faststart) + poster WebP 540x960.
 - `educativo-plantilla-respuesta.mp4` — Reel educativo (D:/Output/TIENDIA/TEMPORADA_EDUCATIVA_2/EPISODIO_05)
 - `catalogo-digital-presentadora.mp4` — Catálogo digital (D:/UGC/proyecto_publicidad/renders/final/catalogo_sol_9x16_v7)
 - `motion3d-cinco-errores.mp4` / `motion3d-pregunta-precio.mp4` — Motion 3D (D:/UGC/salidas/2026-11-11_tiendia-expres/promo250)
+
+## Incorporados el 17-12-2026 (9) — categoría «Marcas, Producto & Creadores»
+- `purafruta-big-bang.mp4`, `purafruta-cartagena.mp4`, `purafruta-sabores.mp4` — Downloads/@rafatherrera/PURA_FRUTA_CAMPAIGN/09_EXPORTS
+- `purafruta-proceso.mp4`, `purafruta-raspao.mp4`, `purafruta-versus.mp4` — Downloads/@rafatherrera/PURA_FRUTA_CAMPAIGN/12_VIDEOS_VIRALES
+- `raul-jurado-agencia.mp4` (07), `raul-quien-elige-reina.mp4` (08), `raul-humor-reacciones.mp4` (03) — Downloads/RAUL DOCTOR/EDIT/out
