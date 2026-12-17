@@ -199,8 +199,8 @@ export const RUSH_MAX_PIECES = 3;
 export const RUSH_MAX_SECONDS = 40;
 /** Pedido mínimo de producción (videos + gráficas) */
 export const MIN_PRODUCTION = 50000;
-/** Por encima de este valor se paga 50 % al iniciar y 50 % antes de la entrega */
-export const SPLIT_PAYMENT_FROM = 150000;
+/** Desde este valor (precio del plan Flash) se paga 50 % al iniciar y 50 % antes de la entrega */
+export const SPLIT_PAYMENT_FROM = 100000;
 
 /** Presupuesto de pauta sugerido (se paga directamente a Meta) */
 export const AD_BUDGET_DAILY = [0, 10000, 15000, 20000, 30000, 50000];

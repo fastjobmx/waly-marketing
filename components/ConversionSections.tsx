@@ -286,7 +286,7 @@ export function GuaranteeAndPaymentsBar() {
         </div>
         <p className="text-[11px] text-zinc-500 mt-3 flex items-center gap-1.5">
           <Clock className="w-3.5 h-3.5 text-cyan-400" />
-          Flash se paga por adelantado; los demás planes, 50 % al iniciar y 50 % antes de la entrega final.
+          Todos los planes se pagan 50 % al iniciar y 50 % antes de la entrega final.
         </p>
       </div>
     </div>
@@ -323,7 +323,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "¿Cómo es el pago?",
-    a: "El plan Flash se paga por adelantado. Impulso, Vende Más y Negocio Activo se pagan 50 % al iniciar y 50 % antes de entregar los archivos finales. Aceptamos Bancolombia, Nequi, Daviplata, Bre-B/PSE y, desde el exterior, Zelle o PayPal.",
+    a: "Todos los planes (Flash, Impulso, Vende Más y Negocio Activo) se pagan 50 % al iniciar y 50 % antes de entregar los archivos finales. Aceptamos Bancolombia, Nequi, Daviplata, Bre-B/PSE y, desde el exterior, Zelle o PayPal.",
   },
 ];
 
